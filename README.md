@@ -168,3 +168,11 @@ You may not copy the source code, reproduce or create derivative works for comme
 
 Reach me via email 😀:
 maciejkuran@gmail.com
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
